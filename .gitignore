@@ -1,0 +1,10 @@
+# Dependencies
+node_modules/
+
+# VitePress cache and temp
+.vitepress/cache/
+.vitepress/.temp/
+.vitepress/dist/
+
+# Temp files
+*.ps1
